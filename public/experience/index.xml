@@ -8,39 +8,46 @@
     <language>en-us</language>
     <atom:link href="http://localhost:1313/experience/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Software Developer - IT Consultant</title>
-      <link>http://localhost:1313/experience/software-developer-it-consultant/</link>
+      <title>Founder</title>
+      <link>http://localhost:1313/experience/founder-ultimalinks/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/experience/software-developer-it-consultant/</guid>
+      <guid>http://localhost:1313/experience/founder-ultimalinks/</guid>
+      <description>Ultimalinks Ltd | Aug 2025 - Present </description>
+    </item>
+    <item>
+      <title>Founder - General Manager</title>
+      <link>http://localhost:1313/experience/founder-usearch/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/experience/founder-usearch/</guid>
+      <description>Usearch Technologies Ltd | Oct 2023 - July 2026 </description>
+    </item>
+    <item>
+      <title>Lead Mobile Developer</title>
+      <link>http://localhost:1313/experience/lead-mobile-developer/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/experience/lead-mobile-developer/</guid>
+      <description>Cyapex Digital Solution Ltd | Jun 2022 - Sep 2023 </description>
+    </item>
+    <item>
+      <title>IT Consultant (freelance)</title>
+      <link>http://localhost:1313/experience/it-consultant/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/experience/it-consultant/</guid>
       <description>AUK Radio Ltd | Feb 2020 - Present </description>
     </item>
     <item>
-      <title>Senior Software Developer</title>
-      <link>http://localhost:1313/experience/senior-software-developer/</link>
+      <title>Software Developer</title>
+      <link>http://localhost:1313/experience/software-developer-usend/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/experience/senior-software-developer/</guid>
-      <description>Usend Technologies Ltd | Aug 2017 - Jan 2020 Bootstrap Carousel </description>
+      <guid>http://localhost:1313/experience/software-developer-usend/</guid>
+      <description>Usend Technologies Ltd | Aug 2017 - May 2022 </description>
     </item>
     <item>
-      <title>Mobile App Developer</title>
-      <link>http://localhost:1313/experience/mobile-app-developer/</link>
+      <title>Webmaster</title>
+      <link>http://localhost:1313/experience/webmaster/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/experience/mobile-app-developer/</guid>
-      <description>Cyapex digital solutions is a small start-up company providing automated solution to businesses of various sizes, with a focus on small and medium local businesses.</description>
-    </item>
-    <item>
-      <title>System Administrator</title>
-      <link>http://localhost:1313/experience/system-administration/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/experience/system-administration/</guid>
-      <description>Pyrogram Technologies Nigeria Limited. | May 2015 - Jul 2016 </description>
-    </item>
-    <item>
-      <title>IT Support Specialist</title>
-      <link>http://localhost:1313/experience/it-support-specialist/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/experience/it-support-specialist/</guid>
-      <description>Aerialview Concept Communication &amp;amp; Business Partners Ltd. | Mar 2014 - Apr 2015 </description>
+      <guid>http://localhost:1313/experience/webmaster/</guid>
+      <description>Aerialview Concept Communication &amp;amp; Business Partners Ltd. | Jul 2014 - Apr 2016 </description>
     </item>
   </channel>
 </rss>

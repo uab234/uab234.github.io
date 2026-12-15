@@ -22,18 +22,18 @@
       <description>In about a decade of working as a web developer, I’ve seen the landscape of web development evolve dramatically. From the days of simple HTML websites to the complex, dynamic applications we build today, certain best practices have remained essential. These practices ensure that our websites are efficient, scalable, and provide a great user experience. Whether you’re a seasoned developer or just starting, adhering to these best practices will significantly improve your development process and the quality of your projects.</description>
     </item>
     <item>
+      <title>Founder</title>
+      <link>http://localhost:1313/experience/founder-ultimalinks/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/experience/founder-ultimalinks/</guid>
+      <description>Ultimalinks Ltd | Aug 2025 - Present </description>
+    </item>
+    <item>
       <title>Nigeria Bedfordshire Community</title>
       <link>http://localhost:1313/projects/nigeria-bedfordshire-community/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/projects/nigeria-bedfordshire-community/</guid>
       <description>A non-governmental organisation website, based in Bedsfordshire, England.</description>
-    </item>
-    <item>
-      <title>Software Developer - IT Consultant</title>
-      <link>http://localhost:1313/experience/software-developer-it-consultant/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/experience/software-developer-it-consultant/</guid>
-      <description>AUK Radio Ltd | Feb 2020 - Present </description>
     </item>
     <item>
       <title>Dynamic Housing Care &amp; Support</title>
@@ -43,11 +43,11 @@
       <description>Dynamic Housing Care &amp;amp; Support is focused on offering a wide range of services to meet the needs of vulnerable individuals, either children or adults, with physical or mental health conditions, learning disabilities, and the elderly.</description>
     </item>
     <item>
-      <title>Senior Software Developer</title>
-      <link>http://localhost:1313/experience/senior-software-developer/</link>
+      <title>Founder - General Manager</title>
+      <link>http://localhost:1313/experience/founder-usearch/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/experience/senior-software-developer/</guid>
-      <description>Usend Technologies Ltd | Aug 2017 - Jan 2020 Bootstrap Carousel </description>
+      <guid>http://localhost:1313/experience/founder-usearch/</guid>
+      <description>Usearch Technologies Ltd | Oct 2023 - July 2026 </description>
     </item>
     <item>
       <title>AUK Radio Ltd</title>
@@ -57,25 +57,25 @@
       <description>Online radio station based in Luton, United Kingdom.</description>
     </item>
     <item>
-      <title>Mobile App Developer</title>
-      <link>http://localhost:1313/experience/mobile-app-developer/</link>
+      <title>Lead Mobile Developer</title>
+      <link>http://localhost:1313/experience/lead-mobile-developer/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/experience/mobile-app-developer/</guid>
-      <description>Cyapex digital solutions is a small start-up company providing automated solution to businesses of various sizes, with a focus on small and medium local businesses.</description>
+      <guid>http://localhost:1313/experience/lead-mobile-developer/</guid>
+      <description>Cyapex Digital Solution Ltd | Jun 2022 - Sep 2023 </description>
     </item>
     <item>
-      <title>System Administrator</title>
-      <link>http://localhost:1313/experience/system-administration/</link>
+      <title>IT Consultant (freelance)</title>
+      <link>http://localhost:1313/experience/it-consultant/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/experience/system-administration/</guid>
-      <description>Pyrogram Technologies Nigeria Limited. | May 2015 - Jul 2016 </description>
+      <guid>http://localhost:1313/experience/it-consultant/</guid>
+      <description>AUK Radio Ltd | Feb 2020 - Present </description>
     </item>
     <item>
-      <title>IT Support Specialist</title>
-      <link>http://localhost:1313/experience/it-support-specialist/</link>
+      <title>Software Developer</title>
+      <link>http://localhost:1313/experience/software-developer-usend/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/experience/it-support-specialist/</guid>
-      <description>Aerialview Concept Communication &amp;amp; Business Partners Ltd. | Mar 2014 - Apr 2015 </description>
+      <guid>http://localhost:1313/experience/software-developer-usend/</guid>
+      <description>Usend Technologies Ltd | Aug 2017 - May 2022 </description>
     </item>
     <item>
       <title>Xpress Personnel Solutions</title>
@@ -90,6 +90,13 @@
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/projects/ruman-food/</guid>
       <description>Food products and agricultural services for Africa.</description>
+    </item>
+    <item>
+      <title>Webmaster</title>
+      <link>http://localhost:1313/experience/webmaster/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/experience/webmaster/</guid>
+      <description>Aerialview Concept Communication &amp;amp; Business Partners Ltd. | Jul 2014 - Apr 2016 </description>
     </item>
     <item>
       <title>Time Span Bot for Telegram</title>
@@ -113,32 +120,11 @@
       <description>A non-governmental organisation website.</description>
     </item>
     <item>
-      <title>The roadmap to tech entry levels</title>
-      <link>http://localhost:1313/blog/roadmap-tech-entry-level/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/blog/roadmap-tech-entry-level/</guid>
-      <description>Interested in technology but no idea where to start.</description>
-    </item>
-    <item>
       <title>NoLimit</title>
       <link>http://localhost:1313/projects/nolimit-internet-service-company/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/projects/nolimit-internet-service-company/</guid>
       <description>24 hours unlimited Internet Service</description>
-    </item>
-    <item>
-      <title>Protect your privacy no matter what!</title>
-      <link>http://localhost:1313/blog/protect-your-privacy/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/blog/protect-your-privacy/</guid>
-      <description>The guides of how to protect your privacy while using tech gadgets</description>
-    </item>
-    <item>
-      <title>The Futurist Tech Wold</title>
-      <link>http://localhost:1313/blog/the-futuristic-tech-world/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/blog/the-futuristic-tech-world/</guid>
-      <description>What the world will look like in the near future</description>
     </item>
     <item>
       <title>Airplaces Nigeria</title>
