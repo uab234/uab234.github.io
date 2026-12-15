@@ -102,41 +102,68 @@ body.dark .header {
 
 /* Contact Form Container */
 .contact-form {
-    max-width: 600px;
-    margin: 0 auto;
-    padding: 1em;
-    background: #f9f9f9;
-    border-radius: 5px;
-    margin-top: 20px;
-  }
-  
-  /* Form Labels */
-  .contact-form label {
-    margin-top: 1em;
+    max-width: var(--main-width);
+    margin: var(--gap) 0;
+    padding: var(--gap);
+    background: var(--entry);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+}
+
+/* Form Labels */
+.contact-form label {
     display: block;
-  }
-  
-  /* Form Inputs and Textarea */
-  .contact-form input,
-  .contact-form textarea {
+    margin-top: var(--content-gap);
+    margin-bottom: 6px;
+    color: var(--primary);
+    font-weight: 500;
+    font-size: 0.95rem;
+}
+
+.contact-form label:first-child {
+    margin-top: 0;
+}
+
+/* Form Inputs and Textarea */
+.contact-form input,
+.contact-form textarea {
     width: 100%;
-    padding: 0.5em;
-    margin-top: 0.5em;
-    border: 1px solid #ccc;
-    border-radius: 3px;
-  }
-  
-  /* Submit Button */
-  .submit-button {
-    margin-top: 1em;
-    padding: 0.5em;
-    color: #fff;
-    background-color: #0c9ba2;
-    border: none;
-    border-radius: 3px;
+    padding: 10px 14px;
+    color: var(--content);
+    background: var(--theme);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    font-family: inherit;
+    font-size: 1rem;
+    box-sizing: border-box;
+    transition: border-color 0.2s ease;
+}
+
+.contact-form textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: var(--primary);
+}
+
+/* Submit Button */
+.submit-button {
+    margin-top: var(--content-gap);
+    padding: 10px 24px;
+    color: var(--theme);
+    background-color: var(--primary);
+    border: 1px solid var(--primary);
+    border-radius: var(--radius);
+    font-weight: 500;
+    font-size: 0.95rem;
     cursor: pointer;
-  }
-  
-  .submit-button:hover {
-    background-color: #31c1c9;
-  }
+    transition: opacity 0.2s ease;
+}
+
+.submit-button:hover {
+    opacity: 0.85;
+}

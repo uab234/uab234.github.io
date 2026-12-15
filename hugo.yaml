@@ -1,6 +1,6 @@
 baseURL: https://uab234.github.io/
 languageCode: en-us
-title: Umar | UAB
+title: Umar
 theme: PaperMod
 
 params:
@@ -8,8 +8,8 @@ params:
     enabled: true
     title: "Umar A Bagwai" # optional default will be site title
     subtitle: "Serial Entrepreneur"
-    description: "Ultralearner, Generalist | Software Developer specialise in web &amp; mobile app development, building something people really need."
-    imageUrl: "/home/uab.png" # optional
+    description: "Ultralearner, Generalist, Software Developer - Building something people need."
+    imageUrl: "/home/umar.jpeg" # optional
     imageTitle: "Umar Photo" # optional
     imageWidth: 120 # 120 custom size
     imageHeight: 120 # 120 custom size

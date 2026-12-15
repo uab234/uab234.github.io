@@ -4,7 +4,8 @@
         {{- if site.Copyright }}
         <span>{{ site.Copyright | markdownify }}</span>
         {{- else }}
-        <span>&copy; {{ now.Year }}  Alright reserved <!-- <a href="{{ "" | absLangURL }}">{{ site.Title }}</a> --></span>
+        <span>&copy; <span id="copyright-year">{{ now.Year }}</span>  Alright reserved <!-- <a href="{{ "" | absLangURL }}">{{ site.Title }}</a> --></span>
+        <script>document.getElementById("copyright-year").textContent = new Date().getFullYear();</script>
         {{- end }}
         {{- print " · "}}
     {{- end }}
