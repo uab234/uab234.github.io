@@ -50,13 +50,6 @@
       <description></description>
     </item>
     <item>
-      <title>Developer</title>
-      <link>http://localhost:1313/tags/developer/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/developer/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Flutter</title>
       <link>http://localhost:1313/tags/flutter/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -85,13 +78,6 @@
       <description></description>
     </item>
     <item>
-      <title>IT Support</title>
-      <link>http://localhost:1313/tags/it-support/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/it-support/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>JavaScript</title>
       <link>http://localhost:1313/tags/javascript/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -103,13 +89,6 @@
       <link>http://localhost:1313/tags/landingpage/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/tags/landingpage/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Maintenance</title>
-      <link>http://localhost:1313/tags/maintenance/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/maintenance/</guid>
       <description></description>
     </item>
     <item>
@@ -155,20 +134,6 @@
       <description></description>
     </item>
     <item>
-      <title>Security</title>
-      <link>http://localhost:1313/tags/security/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/security/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>System Administration</title>
-      <link>http://localhost:1313/tags/system-administration/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/system-administration/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Telegram</title>
       <link>http://localhost:1313/tags/telegram/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -176,17 +141,17 @@
       <description></description>
     </item>
     <item>
-      <title>Troubleshooting</title>
-      <link>http://localhost:1313/tags/troubleshooting/</link>
+      <title>Web Development</title>
+      <link>http://localhost:1313/tags/web-development/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/troubleshooting/</guid>
+      <guid>http://localhost:1313/tags/web-development/</guid>
       <description></description>
     </item>
     <item>
-      <title>Web</title>
-      <link>http://localhost:1313/tags/web/</link>
+      <title>Webmaster</title>
+      <link>http://localhost:1313/tags/webmaster/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/web/</guid>
+      <guid>http://localhost:1313/tags/webmaster/</guid>
       <description></description>
     </item>
     <item>

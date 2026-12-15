@@ -8,20 +8,6 @@
     <language>en-us</language>
     <atom:link href="http://localhost:1313/tags/mobile/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Software Developer - IT Consultant</title>
-      <link>http://localhost:1313/experience/software-developer-it-consultant/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/experience/software-developer-it-consultant/</guid>
-      <description>AUK Radio Ltd | Feb 2020 - Present </description>
-    </item>
-    <item>
-      <title>Mobile App Developer</title>
-      <link>http://localhost:1313/experience/mobile-app-developer/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/experience/mobile-app-developer/</guid>
-      <description>Cyapex digital solutions is a small start-up company providing automated solution to businesses of various sizes, with a focus on small and medium local businesses.</description>
-    </item>
-    <item>
       <title>Usearch Mobile App</title>
       <link>http://localhost:1313/projects/usearch-mobile-app/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
