@@ -129,7 +129,8 @@ body.dark .header {
 .contact-form textarea {
     width: 100%;
     padding: 10px 14px;
-    color: var(--content);
+    color: var(--primary);
+    caret-color: var(--primary);
     background: var(--theme);
     border: 1px solid var(--border);
     border-radius: var(--radius);
@@ -137,6 +138,12 @@ body.dark .header {
     font-size: 1rem;
     box-sizing: border-box;
     transition: border-color 0.2s ease;
+}
+
+.dark .contact-form input,
+.dark .contact-form textarea {
+    color: var(--primary);
+    -webkit-text-fill-color: var(--primary);
 }
 
 .contact-form textarea {
