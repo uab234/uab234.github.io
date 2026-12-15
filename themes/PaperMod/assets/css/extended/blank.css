@@ -30,20 +30,6 @@ body.dark .header {
     --header-shadow: rgba(0, 0, 0, 0.3); /* More pronounced shadow for dark theme */
 }
 
-.profile img {
-    border-radius: 25%; /* Squircle shape */
-    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
-    object-fit: fit;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-    border: 1px solid #fff; /* Adds a white border */
-}
-
-/* Hover effect */
-/*.profile img:hover {
-    transform: scale(1.1);
-    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.3); /* Enhances shadow on hover */
-/*    } */
-
 .navbar {
     background-color: #ffffff; /* Background color for the navbar */
     border-bottom: 1px solid #e0e0e0; /* Light border at the bottom */
